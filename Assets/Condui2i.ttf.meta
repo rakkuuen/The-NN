@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 539ab7bb3b14ddf4a8acf93dd3406b35
+timeCreated: 1501570007
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Conduit 2 Italics (BRK)
+  fontNames:
+  - Conduit 2 Italics (BRK)
+  fallbackFontReferences: []
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
